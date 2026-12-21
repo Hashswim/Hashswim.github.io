@@ -64,8 +64,9 @@
           <div>
             <p class="lead">${h.lead}</p>
             <div class="btns">
-              <a class="btn primary" href="${c.resume}" download>${DL}${t('resume')}</a>
-              <a class="btn" href="${c.portfolio}" download>${DL}${t('portfolio')}</a>
+              <a class="btn primary" href="${c.resume}" download="서수영_이력서.pdf">${DL}${t('resume')}</a>
+              <a class="btn" href="${c.cover}" download="서수영_자기소개서.pdf">${DL}${t('cover')}</a>
+              <a class="btn" href="${c.portfolio}" download="서수영_포트폴리오.pdf">${DL}${t('portfolio')}</a>
             </div>
             <div class="links">
               <a href="mailto:${c.email}">${ICON.mail}Email</a>
