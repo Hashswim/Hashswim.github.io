@@ -203,7 +203,7 @@ window.SITE = {
   ],
   "projects": {
     "scentsmart": {
-      "img": "assets/img/scentsmart.jpg",
+      "img": "assets/img/scentsmart.jpg?v=3",
       "visual": "latency",
       "ko": {
         "name": "ScentSmart",
@@ -389,7 +389,7 @@ window.SITE = {
       }
     },
     "gonggan": {
-      "img": "assets/img/gonggan.jpg",
+      "img": "assets/img/gonggan.jpg?v=3",
       "ko": {
         "name": "24시 공간카페 회원관리",
         "crumb": "프리랜서 / 2025–2026",
@@ -524,7 +524,7 @@ window.SITE = {
           ]
         ]
       },
-      "cardImg": "assets/img/gonggan.jpg"
+      "cardImg": "assets/img/gonggan.jpg?v=3"
     },
     "toolguard": {
       "ko": {
@@ -600,11 +600,11 @@ window.SITE = {
         ],
         "gallery": [
           [
-            "assets/img/toolguard_dashboard.jpg",
+            "assets/img/toolguard_dashboard.jpg?v=3",
             "관제 대시보드. 기록 데이터를 재생한 시연 화면으로, 실제 설비를 제어하지 않습니다."
           ],
           [
-            "assets/img/toolguard_model.jpg",
+            "assets/img/toolguard_model.jpg?v=3",
             "후보 모델을 같은 구간에서 비교하고, 관리자가 교체를 승인·거절·복구하는 화면"
           ]
         ]
@@ -682,16 +682,16 @@ window.SITE = {
         ],
         "gallery": [
           [
-            "assets/img/toolguard_dashboard.jpg",
+            "assets/img/toolguard_dashboard.jpg?v=3",
             "Monitoring dashboard. A demo that replays recorded data; it does not control real machines."
           ],
           [
-            "assets/img/toolguard_model.jpg",
+            "assets/img/toolguard_model.jpg?v=3",
             "Comparing the candidate model on the same window, with approve, reject and restore actions"
           ]
         ]
       },
-      "cardImg": "assets/img/toolguard_card.jpg"
+      "cardImg": "assets/img/toolguard_card.jpg?v=3"
     },
     "talence": {
       "ko": {
@@ -748,7 +748,7 @@ window.SITE = {
         ],
         "gallery": [
           [
-            "assets/img/talence_arch.jpg",
+            "assets/img/talence_arch.jpg?v=3",
             "전체 시스템 아키텍처 (팀 작성)"
           ]
         ]
@@ -807,7 +807,7 @@ window.SITE = {
         ],
         "gallery": [
           [
-            "assets/img/talence_arch.jpg",
+            "assets/img/talence_arch.jpg?v=3",
             "Overall system architecture (team diagram)"
           ]
         ]
@@ -815,7 +815,7 @@ window.SITE = {
       "visual": "batch"
     },
     "esp32": {
-      "img": "assets/img/esp32.jpg",
+      "img": "assets/img/esp32.jpg?v=3",
       "ko": {
         "name": "ESP32 IoT 스위치",
         "crumb": "개인 프로젝트 / 2025",
@@ -894,10 +894,10 @@ window.SITE = {
           ]
         ]
       },
-      "cardImg": "assets/img/esp32.jpg"
+      "cardImg": "assets/img/esp32.jpg?v=3"
     },
     "anigen": {
-      "img": "assets/img/anigen.jpg",
+      "img": "assets/img/anigen.jpg?v=3",
       "ko": {
         "name": "AniGen",
         "crumb": "개인 프로젝트 / 2024",
@@ -976,7 +976,7 @@ window.SITE = {
           ]
         ]
       },
-      "cardImg": "assets/img/anigen.jpg"
+      "cardImg": "assets/img/anigen.jpg?v=3"
     },
     "zipsa": {
       "ko": {
