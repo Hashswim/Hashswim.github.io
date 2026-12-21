@@ -36,7 +36,8 @@ window.SITE = {
       "batch1v": "인력 300명 · 이력 1,257건 적재",
       "batch2": "같은 파일 다시 실행",
       "batch2v": "중복 없이 그대로",
-      "reanalysis": "재분석"
+      "reanalysis": "재분석",
+      "cover": "자기소개서 PDF"
     },
     "en": {
       "nav.about": "About",
@@ -44,8 +45,8 @@ window.SITE = {
       "nav.experience": "Experience",
       "nav.education": "Education",
       "ui.top": "Back to top",
-      "resume": "Resume PDF",
-      "portfolio": "Portfolio PDF",
+      "resume": "Resume PDF (KO)",
+      "portfolio": "Portfolio PDF (KO)",
       "blog": "Tech blog",
       "featured": "Featured projects",
       "others": "Other projects",
@@ -73,27 +74,29 @@ window.SITE = {
       "batch1v": "300 people · 1,257 records loaded",
       "batch2": "Same file again",
       "batch2v": "No duplicates",
-      "reanalysis": "Re-analysis"
+      "reanalysis": "Re-analysis",
+      "cover": "Cover Letter PDF (KO)"
     }
   },
   "hero": {
     "ko": {
       "name": "서수영",
       "role": "Application SW Engineer",
-      "lead": "의료기기 장비 제어 프로그램 개발부터 출시 전 테스트까지 맡았습니다.<br>장비가 늦거나 예외가 생겨도 결과를 믿을 수 있는 소프트웨어를 만듭니다."
+      "lead": "의료기기 장비 제어 프로그램 개발부터 출시 전 테스트까지 맡았습니다.<br>데이터 흐름을 추적해 원인을 찾고, 구현부터 검증까지 책임집니다."
     },
     "en": {
       "name": "Su Young Seo",
       "role": "Application SW Engineer",
-      "lead": "At a medical device company, I built the PC software that controls the device and ran its pre-release testing.<br>I build software whose results hold up even when the hardware is slow or something fails."
+      "lead": "I built the PC software that controls a medical device and ran its pre-release testing.<br>I trace data flows to find root causes, and own the work from implementation to verification."
     }
   },
   "contact": {
     "email": "ss991117@naver.com",
     "github": "https://github.com/Hashswim",
     "blog": "https://velog.io/@khan991117",
-    "resume": "downloads/resume.pdf",
-    "portfolio": "downloads/portfolio.pdf"
+    "resume": "downloads/resume.pdf?v=4",
+    "portfolio": "downloads/portfolio.pdf?v=4",
+    "cover": "downloads/cover-letter.pdf?v=4"
   },
   "about": {
     "ko": {
@@ -284,7 +287,7 @@ window.SITE = {
             "2025 MEDITEK Innovation Awards (회사·제품)"
           ]
         ],
-        "lesson": "장비 값을 화면에 보여주는 것보다, 응답이 늦거나 예외가 생겨도 결과를 믿을 수 있게 만드는 것이 더 어려웠습니다.",
+        "lesson": "화면에 보이는 증상만으로는 원인을 찾을 수 없었고, 데이터가 전달되는 경로와 처리되는 경로를 나눠 확인해야 했습니다.",
         "meta": [
           [
             "기간",
@@ -375,7 +378,7 @@ window.SITE = {
             "2025 MEDITEK Innovation Awards (company & product)"
           ]
         ],
-        "lesson": "Showing device values on screen was the easy part. Making the results trustworthy when the device is slow or something fails was much harder.",
+        "lesson": "The symptom on screen didn't reveal the cause. I had to check the path where data was passed and the path where it was processed, separately.",
         "meta": [
           [
             "Period",
