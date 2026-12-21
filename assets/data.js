@@ -69,8 +69,8 @@ window.SITE = {
       ] }
   },
 
-  featured: ["scentsmart", "gonggan"],
-  others: ["toolguard", "talence", "esp32", "anigen", "zipsa", "split"],
+  featured: ["scentsmart", "gonggan", "toolguard", "talence", "esp32", "anigen"],
+  others: ["zipsa", "split"],
 
   projects: {
     scentsmart: {
@@ -171,6 +171,7 @@ window.SITE = {
       img: "assets/img/toolguard.jpg",
       ko: {
         name: "ToolGuard", crumb: "SKALA 팀 프로젝트 / 2026",
+        card: "CNC 가공 전류로 공구 이상을 미리 알려주는 서비스에서, 경보 이후 확인 정보와 모델 교체·복구 기준을 설계했습니다.",
         line: "CNC 가공 전류로 공구 이상을 미리 알려주는 감시 서비스",
         stack: "Python · TensorFlow(LSTM) · FastAPI · MLflow · Docker",
         role: "팀 프로젝트 · 운영 흐름·감시 기준 설계, 발표",
@@ -191,6 +192,7 @@ window.SITE = {
       },
       en: {
         name: "ToolGuard", crumb: "SKALA team project / 2026",
+        card: "Designed the post-alert checks and the model replacement and rollback rules for a service that warns of CNC tool anomalies from machining current.",
         line: "Early warning of CNC tool anomalies from spindle current",
         stack: "Python · TensorFlow (LSTM) · FastAPI · MLflow · Docker",
         role: "Team project · Operations flow and alert criteria design, presentation",
@@ -215,6 +217,7 @@ window.SITE = {
       img: "assets/img/talence.jpg",
       ko: {
         name: "TALENCE", crumb: "SKALA 최종 프로젝트 / 2026",
+        card: "인력 추천 시스템의 서버를 개발하고, 다시 실행해도 안전한 적재 배치와 작업 큐로 재분석을 38초에서 5초로 줄였습니다.",
         line: "인사·원가 데이터로 프로젝트에 맞는 인력을 추천하는 시스템",
         stack: "Java 21 · Spring Boot 3.5 · PostgreSQL · AWS EKS",
         role: "5명 팀 · 서버 개발",
@@ -233,6 +236,7 @@ window.SITE = {
       },
       en: {
         name: "TALENCE", crumb: "SKALA final project / 2026",
+        card: "Built the server for a staffing recommender, with a re-run-safe loading batch and a job queue that cut re-analysis from 38 s to 5 s.",
         line: "Staffing recommendations from HR and cost data",
         stack: "Java 21 · Spring Boot 3.5 · PostgreSQL · AWS EKS",
         role: "Team of 5 · Server development",
@@ -255,6 +259,7 @@ window.SITE = {
       img: "assets/img/esp32.jpg",
       ko: {
         name: "ESP32 IoT 스위치", crumb: "개인 프로젝트 / 2025",
+        card: "벽 스위치를 앱으로도 켜고 끌 수 있게 회로·펌웨어·iOS 앱을 만들고, BLE로 장치 연결 상태를 관리했습니다.",
         line: "벽 스위치를 앱으로도 켜고 끌 수 있게 바꾼 프로젝트",
         stack: "ESP32 · Relay · BLE · SwiftUI",
         role: "개인 프로젝트 · 회로, 펌웨어, iOS 앱",
@@ -270,6 +275,7 @@ window.SITE = {
       },
       en: {
         name: "ESP32 IoT Switch", crumb: "Personal project / 2025",
+        card: "Built the circuit, firmware and iOS app to control a wall switch from an app, managing the device connection over BLE.",
         line: "Turning a wall switch into an app-controlled switch",
         stack: "ESP32 · Relay · BLE · SwiftUI",
         role: "Personal project · Circuit, firmware, iOS app",
@@ -289,6 +295,7 @@ window.SITE = {
       img: "assets/img/anigen.jpg",
       ko: {
         name: "AniGen", crumb: "개인 프로젝트 / 2024",
+        card: "Stable Diffusion을 6-bit로 압축·Core ML로 변환해 서버 없이 아이폰에서 돌리는 앱을 App Store에 출시했습니다.",
         line: "Stable Diffusion을 아이폰에서 바로 돌리는 앱, App Store 출시",
         stack: "Python · Core ML · Diffusers · SwiftUI",
         role: "개인 프로젝트 · App Store 출시",
@@ -304,6 +311,7 @@ window.SITE = {
       },
       en: {
         name: "AniGen", crumb: "Personal project / 2024",
+        card: "Quantized Stable Diffusion to 6-bit and converted it to Core ML so it runs on iPhone with no server, shipped on the App Store.",
         line: "On-device Stable Diffusion for iPhone, shipped on the App Store",
         stack: "Python · Core ML · Diffusers · SwiftUI",
         role: "Personal project · Shipped on the App Store",

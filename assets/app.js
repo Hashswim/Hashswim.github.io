@@ -37,7 +37,7 @@
     const h = S.hero[lang], c = S.contact;
     const feat = S.featured.map(id => {
       const p = P(id), pr = S.projects[id];
-      const visual = pr.visual === 'latency' ? `<div class="visual">${latencyVisual()}</div>` : `<div class="visual photo"><img src="${pr.img}" alt="${p.figCap}" loading="lazy"></div>`;
+      const visual = pr.visual === 'latency' ? `<div class="visual">${latencyVisual()}</div>` : `<div class="visual framed"><img src="${pr.img}" alt="${p.figCap}" loading="lazy"></div>`;
       return `<a class="card" href="#project/${id}">${visual}<div class="body"><div class="ttl"><h3>${p.name}</h3>${ARROW}</div><p>${p.card}</p><div class="stack">${p.stack}</div></div></a>`;
     }).join('');
     const others = S.others.map(id => { const p = P(id); return `<a class="rowl" href="#project/${id}"><b>${p.name}</b><span class="d">${p.line}</span><span></span>${ARROW}</a>`; }).join('');
@@ -66,7 +66,6 @@
         <section class="sec" id="projects">
           <h2>${t('featured')}</h2>
           <div class="feat">${feat}</div>
-          <div class="note"><span>${t('feature1Note')}</span><span>${t('feature2Note')}</span></div>
           <h3 class="sub">${t('others')}</h3>
           <div class="rows">${others}</div>
         </section>
