@@ -33,11 +33,23 @@
     </div>`;
   }
 
+  function batchVisual() {
+    const chk = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>';
+    return `<div class="lat batch" aria-hidden="true">
+      <div class="cap"><span>${t('batchCap')}</span><span>TALENCE</span></div>
+      <div class="brow"><span class="k">${t('batch1')}</span><span>${t('batch1v')}</span></div>
+      <div class="brow"><span class="k">${t('batch2')}</span><span class="ok">${chk}${t('batch2v')}</span></div>
+      <div class="foot"><span class="k">${t('reanalysis')}</span><span class="num"><s>38s</s> → <b>5s</b></span></div>
+    </div>`;
+  }
+
   function home() {
     const h = S.hero[lang], c = S.contact;
     const feat = S.featured.map(id => {
       const p = P(id), pr = S.projects[id];
-      const visual = pr.visual === 'latency' ? `<div class="visual">${latencyVisual()}</div>` : `<div class="visual framed"><img src="${pr.img}" alt="${p.figCap}" loading="lazy"></div>`;
+      const visual = pr.visual === 'latency' ? `<div class="visual">${latencyVisual()}</div>`
+        : pr.visual === 'batch' ? `<div class="visual">${batchVisual()}</div>`
+        : `<div class="visual framed"><img src="${pr.cardImg || pr.img}" alt="${p.figCap || p.name}" loading="lazy"></div>`;
       return `<a class="card" href="#project/${id}">${visual}<div class="body"><div class="ttl"><h3>${p.name}</h3>${ARROW}</div><p>${p.card}</p><div class="stack">${p.stack}</div></div></a>`;
     }).join('');
     const others = S.others.map(id => { const p = P(id); return `<a class="rowl" href="#project/${id}"><b>${p.name}</b><span class="d">${p.line}</span><span></span>${ARROW}</a>`; }).join('');
@@ -112,7 +124,8 @@
           <div class="lat" id="latBox"></div></div><div class="figcap">${t('latCap')}</div>`;
       }
     }
-    if (pr.img) s1 += `<div class="figure"><img src="${pr.img}" alt="${p.figCap}"></div><div class="figcap">${p.figCap}</div>`;
+    const gal = p.gallery || (pr.img ? [[pr.img, p.figCap]] : []);
+    gal.forEach(([src, cap]) => { s1 += `<div class="figure"><img src="${src}" alt="${cap}" loading="lazy"></div><div class="figcap">${cap}</div>`; });
     if (p.flow) s1 += `<h3>${p.flowTitle}</h3><div class="flow">${p.flow.map((f, k) => `${k ? `<span class="ar">${ARROW}</span>` : ''}<div class="st"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('')}</div>`;
     if (p.table) s1 += `<h3>${p.tableTitle}</h3><div class="tbl">${p.table.map(r => `<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join('')}</div>`;
     if (s1) html += `<section>${s1}</section>`;
