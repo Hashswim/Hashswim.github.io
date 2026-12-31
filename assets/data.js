@@ -29,6 +29,7 @@ window.SITE = {
       "before": "개선 전",
       "after": "개선 후",
       "latCap": "명령 → 장비 응답 → 화면 반영",
+      "latBefore": "앞의 처리가 끝나기를 기다리는 동기 통신",
       "latOk": "비동기 통신으로 전환",
       "title": "서수영 · Application SW Engineer",
       "batchCap": "엑셀 적재 배치",
@@ -67,6 +68,7 @@ window.SITE = {
       "before": "Before",
       "after": "After",
       "latCap": "Command → device reply → screen",
+      "latBefore": "Synchronous, each step waited for the last",
       "latOk": "Switched to async I/O",
       "title": "Su Young Seo · Application SW Engineer",
       "batchCap": "Excel loading batch",
@@ -94,9 +96,9 @@ window.SITE = {
     "email": "ss991117@naver.com",
     "github": "https://github.com/Hashswim",
     "blog": "https://velog.io/@khan991117",
-    "resume": "downloads/resume.pdf?v=4",
-    "portfolio": "downloads/portfolio.pdf?v=4",
-    "cover": "downloads/cover-letter.pdf?v=4"
+    "resume": "downloads/resume.pdf?v=5",
+    "portfolio": "downloads/portfolio.pdf?v=5",
+    "cover": "downloads/cover-letter.pdf?v=5"
   },
   "about": {
     "ko": {
@@ -106,7 +108,7 @@ window.SITE = {
       "paras": [
         [
           "장비와 연결되는 프로그램을 만들어 왔습니다.",
-          "디지털센트에서 치매진단 의료기기 ScentSmart의 PC 프로그램을 개발했습니다. 발향장치 12개를 COM 포트로 제어하고, 제어보드에서 올라오는 센서값과 상태를 화면에 보여주는 일이었습니다. 시제품과 통합한 뒤 1초 가까이 늦던 장비 응답은 동기 처리 구조를 비동기 통신으로 바꿔 0.1초 수준으로 줄였습니다."
+          "디지털센트에서 치매진단 의료기기 ScentSmart의 PC 프로그램을 개발했습니다. 발향장치 12개를 COM 포트로 제어하고, 제어보드에서 올라오는 센서값과 상태를 화면에 보여주는 일이었습니다. 시제품과 통합한 뒤 늦어진 장비 응답은 동기 방식이던 통신을 비동기로 바꿔 줄였습니다."
         ],
         [
           "만든 것은 테스트로 증명합니다.",
@@ -141,7 +143,7 @@ window.SITE = {
         ],
         [
           "DB · Data",
-          "PostgreSQL, MySQL, SQL(SQLD), Pandas, PyTorch, MLflow"
+          "PostgreSQL, MySQL, SQLite, SQL(SQLD), Pandas, PyTorch, MLflow"
         ]
       ]
     },
@@ -152,7 +154,7 @@ window.SITE = {
       "paras": [
         [
           "I build software that connects to hardware.",
-          "At Digital Cent I developed the PC software for ScentSmart, a dementia-screening medical device. It controlled 12 scent-release units over a COM port and displayed sensor values and status from the control board. After integration with the prototype, device responses lagged by about one second; I changed the synchronous design to asynchronous communication and brought it down to about 0.1 s."
+          "At Digital Cent I developed the PC software for ScentSmart, a dementia-screening medical device. It controlled 12 scent-release units over a COM port and displayed sensor values and status from the control board. After integration with the prototype, device responses lagged on screen; I moved the synchronous communication to an asynchronous design and reduced the delay."
         ],
         [
           "I prove what I build with tests.",
@@ -187,7 +189,7 @@ window.SITE = {
         ],
         [
           "DB · Data",
-          "PostgreSQL, MySQL, SQL (SQLD), Pandas, PyTorch, MLflow"
+          "PostgreSQL, MySQL, SQLite, SQL (SQLD), Pandas, PyTorch, MLflow"
         ]
       ]
     }
@@ -211,14 +213,14 @@ window.SITE = {
       "ko": {
         "name": "ScentSmart",
         "crumb": "디지털센트 / 2024–2025",
-        "card": "의료기기 발향장치 12종을 제어하는 PC 프로그램을 만들고, 1초 걸리던 장비 응답을 0.1초로 줄였습니다.",
+        "card": "의료기기 발향장치 12종을 제어하는 PC 프로그램을 만들고, 통신을 비동기로 바꿔 장비 응답 지연을 줄였습니다.",
         "line": "의료기기 장비 제어·모니터링 프로그램",
         "stack": "Python · PySide6 · C# WinForms · Serial(COM)",
         "role": "실무 · PC 프로그램 개발, 장치·SW 통합 검증",
         "sum": "치매진단 의료기기 ScentSmart의 후각 검사 화면과 발향장치 12종 제어·유량 모니터링 프로그램을 개발했습니다.",
-        "problemTitle": "장비는 응답했는데, 화면은 1초 늦었습니다",
+        "problemTitle": "장비는 응답했는데, 화면은 늦었습니다",
         "problem": [
-          "시제품 제작 업체와 장치·SW를 통합하자, 명령을 보낸 뒤 장비 응답이 화면에 반영되기까지 약 1초가 걸렸습니다. 검사 화면에서는 장비 상태가 바로 보여야 했기 때문에 이 지연을 줄여야 했습니다."
+          "시제품 제작 업체와 장치·SW를 통합하자, 명령을 보낸 뒤 장비 응답이 화면에 늦게 반영됐습니다. 검사 화면에서는 장비 상태가 바로 보여야 했기 때문에 이 지연을 줄여야 했습니다."
         ],
         "figCap": "전시 현장에서 장비로 시향하는 모습",
         "flowTitle": "검사 화면에서 장비까지",
@@ -258,11 +260,11 @@ window.SITE = {
         "items": [
           [
             "지연 구간을 나눠서 찾기",
-            "데이터가 전달되는 경로와 처리되는 경로를 나눠 확인했고, 프로세스 간 동기 통신과 메모리 처리에서 병목을 찾았습니다."
+            "데이터가 전달되는 경로와 처리되는 경로를 나눠 확인했고, 앞의 처리가 끝나기를 기다리는 동기 통신에서 병목을 찾았습니다."
           ],
           [
             "동기 통신을 비동기로 바꾸기",
-            "프로세스 간 통신을 비동기 방식으로 바꾸고 메모리 처리 로직을 개선해, 장비 응답이 화면에 반영되는 시간을 약 0.1초로 줄였습니다."
+            "통신을 비동기 방식으로 바꿔, 장비 응답이 화면에 늦게 반영되던 문제를 줄였습니다."
           ],
           [
             "테스트케이스로 출시 전 결함 찾기",
@@ -271,8 +273,8 @@ window.SITE = {
         ],
         "results": [
           [
-            "1초 → 0.1초",
-            "장비 응답 지연"
+            "지연 감소",
+            "동기 통신을 비동기로 전환"
           ],
           [
             "200여 건",
@@ -302,14 +304,14 @@ window.SITE = {
       "en": {
         "name": "ScentSmart",
         "crumb": "Digital Cent / 2024–2025",
-        "card": "Built the PC software that drives 12 scent units in a medical device, and cut device response time from 1 s to 0.1 s.",
+        "card": "Built the PC software that drives 12 scent units in a medical device, and reduced device response delay by moving to async communication.",
         "line": "Control and monitoring software for a medical device",
         "stack": "Python · PySide6 · C# WinForms · Serial (COM)",
         "role": "Work · Desktop software, device-software integration testing",
         "sum": "Developed the olfactory test screen and the control and flow-monitoring program for 12 scent-release units of ScentSmart, a dementia-screening medical device.",
-        "problemTitle": "The device replied, but the screen was a second late",
+        "problemTitle": "The device replied, but the screen was late",
         "problem": [
-          "After integrating the software with the prototype from our manufacturing partner, it took about one second for a device reply to show up on screen. The test screen had to reflect device state immediately, so the delay had to go."
+          "After integrating the software with the prototype from our manufacturing partner, device replies were slow to show up on screen. The test screen had to reflect device state immediately, so the delay had to go."
         ],
         "figCap": "Visitors trying the device at an exhibition",
         "flowTitle": "From the test screen to the device",
@@ -349,11 +351,11 @@ window.SITE = {
         "items": [
           [
             "Splitting the delay into segments",
-            "Checked the transfer path and the processing path separately, and found bottlenecks in synchronous inter-process communication and in memory handling."
+            "Checked the transfer path and the processing path separately, and found the bottleneck in synchronous communication that waited for each step to finish."
           ],
           [
             "Moving from sync to async",
-            "Switched inter-process communication to an asynchronous design and improved the memory handling logic, bringing on-screen response time down to about 0.1 s."
+            "Switched the communication to an asynchronous design, which reduced the delay before device replies appeared on screen."
           ],
           [
             "Finding defects before release",
@@ -362,8 +364,8 @@ window.SITE = {
         ],
         "results": [
           [
-            "1 s → 0.1 s",
-            "Device response latency"
+            "Less delay",
+            "Sync communication moved to async"
           ],
           [
             "~200",
@@ -398,7 +400,7 @@ window.SITE = {
         "crumb": "프리랜서 / 2025–2026",
         "card": "매장 회원과 사물함 이용 기간을 관리하는 Windows 프로그램을 혼자 만들어, 납품하고 매장에 설치까지 했습니다.",
         "line": "매장 회원관리 Windows 프로그램 외주 개발",
-        "stack": "C++17 · Qt 6.5 · MySQL · GitHub Actions",
+        "stack": "C++17 · Qt 6.5 · SQLite · GitHub Actions",
         "role": "1인 외주 개발 · 설계부터 현장 설치까지",
         "sum": "매장 회원과 사물함 이용 기간을 관리하는 Windows 프로그램을 설계·개발하고, GitHub Actions로 빌드해 매장에 설치했습니다.",
         "problemTitle": "회원과 사물함 이용 기간을 한 화면에서",
@@ -418,7 +420,7 @@ window.SITE = {
           ],
           [
             "저장",
-            "MySQL"
+            "SQLite"
           ],
           [
             "빌드 · 설치",
@@ -432,7 +434,7 @@ window.SITE = {
           ],
           [
             "DB 스키마 설계",
-            "회원과 이용 기간 정보를 저장하는 MySQL 스키마를 설계하고 프로그램과 연동했습니다."
+            "회원과 이용 기간 정보를 저장하는 SQLite 테이블을 설계하고 프로그램과 연동했습니다."
           ],
           [
             "빌드와 현장 설치",
@@ -456,7 +458,7 @@ window.SITE = {
           ],
           [
             "사용 기술",
-            "C++17, Qt 6.5, MySQL, GitHub Actions"
+            "C++17, Qt 6.5, SQLite, GitHub Actions"
           ]
         ]
       },
@@ -465,7 +467,7 @@ window.SITE = {
         "crumb": "Freelance / 2025–2026",
         "card": "Built a Windows app for managing members and locker periods on my own, then delivered and installed it at the store.",
         "line": "Freelance Windows app for member management",
-        "stack": "C++17 · Qt 6.5 · MySQL · GitHub Actions",
+        "stack": "C++17 · Qt 6.5 · SQLite · GitHub Actions",
         "role": "Solo freelance project · from design to on-site install",
         "sum": "Designed and built a Windows app that manages members and locker rental periods, built it with GitHub Actions, and installed it at the store.",
         "problemTitle": "Members and locker periods on one screen",
@@ -485,7 +487,7 @@ window.SITE = {
           ],
           [
             "Storage",
-            "MySQL"
+            "SQLite"
           ],
           [
             "Build · Install",
@@ -499,7 +501,7 @@ window.SITE = {
           ],
           [
             "Database schema",
-            "Designed the MySQL schema for members and rental periods and connected it to the app."
+            "Designed the SQLite schema for members and rental periods and connected it to the app."
           ],
           [
             "Build and on-site install",
@@ -523,7 +525,7 @@ window.SITE = {
           ],
           [
             "Stack",
-            "C++17, Qt 6.5, MySQL, GitHub Actions"
+            "C++17, Qt 6.5, SQLite, GitHub Actions"
           ]
         ]
       },
@@ -1131,21 +1133,21 @@ window.SITE = {
         "items": [
           "Python·PySide6로 후각 검사 화면, C#·Windows Forms로 발향장치 12종 제어·유량 모니터링 프로그램 구현",
           "COM 포트로 ATmega 제어보드의 센서값·상태를 받아 표시, 시제품 제작 업체와 장치·SW 통합 검증",
-          "통합 후 응답 지연을 추적해 동기 통신·메모리 처리 병목을 찾고 비동기 통신으로 개선 (약 1초 → 0.1초)",
+          "통합 후 응답 지연을 추적해 동기 통신 병목을 찾고, 비동기 통신으로 바꿔 지연 단축",
           "GMP 인증 대응 테스트케이스 200여 건 작성·실행, 출시 전 결함 40여 건 수정, IEC 62304 기반 SW 문서화",
           "2025 MEDITEK Innovation Awards Best 10 (회사·제품)"
         ],
-        "stack": "Python · PySide6 · C# WinForms · Serial(COM) · Flutter · PyTorch"
+        "stack": "Python · PySide6 · C# WinForms · Serial(COM) · Flutter · scikit-learn"
       },
       {
         "org": "24시 공간카페",
         "role": "프리랜서 · 외주 개발",
         "date": "2025.12 – 2026.02",
         "items": [
-          "C++17·Qt 6.5로 매장 회원관리 Windows 프로그램 설계·개발, MySQL 스키마 설계·연동",
+          "C++17·Qt 6.5로 매장 회원관리 Windows 프로그램 설계·개발, SQLite 테이블 설계·연동",
           "GitHub Actions로 Windows 빌드, 공급계약 체결 후 매장에 방문 설치"
         ],
-        "stack": "C++17 · Qt 6.5 · MySQL · GitHub Actions"
+        "stack": "C++17 · Qt 6.5 · SQLite · GitHub Actions"
       },
       {
         "org": "뉴로클",
@@ -1173,21 +1175,21 @@ window.SITE = {
         "items": [
           "Built the olfactory test screen in Python/PySide6 and a C# Windows Forms program to control 12 scent units and monitor flow",
           "Read sensor values and status from an ATmega control board over COM; integration testing with the prototype manufacturer",
-          "Traced post-integration latency to synchronous IPC and memory handling, moved to async I/O (about 1 s → 0.1 s)",
+          "Traced post-integration latency to synchronous communication and reduced it by moving to async",
           "Wrote and ran ~200 test cases for GMP certification, fixed ~40 defects before release, IEC 62304 documentation",
           "2025 MEDITEK Innovation Awards Best 10 (company & product)"
         ],
-        "stack": "Python · PySide6 · C# WinForms · Serial (COM) · Flutter · PyTorch"
+        "stack": "Python · PySide6 · C# WinForms · Serial (COM) · Flutter · scikit-learn"
       },
       {
         "org": "24-hour Study Cafe",
         "role": "Freelance developer",
         "date": "2025.12 – 2026.02",
         "items": [
-          "Designed and built a member-management Windows app in C++17/Qt 6.5 with a MySQL schema",
+          "Designed and built a member-management Windows app in C++17/Qt 6.5 with a SQLite database",
           "Windows builds with GitHub Actions; installed on site under a supply contract"
         ],
-        "stack": "C++17 · Qt 6.5 · MySQL · GitHub Actions"
+        "stack": "C++17 · Qt 6.5 · SQLite · GitHub Actions"
       },
       {
         "org": "Neurocle",
