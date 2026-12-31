@@ -25,11 +25,11 @@
   }
 
   function latencyVisual() {
-    return `<div class="lat" aria-hidden="true">
+    return `<div class="lat batch" aria-hidden="true">
       <div class="cap"><span>${t('latCap')}</span><span>ScentSmart</span></div>
-      <div class="row"><span>${t('before')}</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="v">1.0s</span></div>
-      <div class="row"><span>${t('after')}</span><div class="track"><div class="fill good" style="width:10%"></div></div><span class="v">0.1s</span></div>
-      <div class="foot"><span class="ok"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>${t('latOk')}</span><span class="muted">· Serial(COM) · ATmega</span></div>
+      <div class="brow"><span class="k">${t('before')}</span><span>${t('latBefore')}</span></div>
+      <div class="brow"><span class="k">${t('after')}</span><span class="ok"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>${t('latOk')}</span></div>
+      <div class="foot"><span class="k">Serial(COM) · ATmega</span></div>
     </div>`;
   }
 
@@ -145,9 +145,7 @@
       const draw = (mode) => {
         const after = mode === 'after';
         lb.innerHTML = `<div class="cap"><span>${t('latCap')}</span><span>${after ? t('after') : t('before')}</span></div>
-          <div class="row"><span>${t('before')}</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="v">1.0s</span></div>
-          <div class="row"><span>${t('after')}</span><div class="track"><div class="fill ${after ? 'good' : ''}" style="width:${after ? 10 : 0}%"></div></div><span class="v">${after ? '0.1s' : '–'}</span></div>
-          <div class="foot">${after ? `<span class="ok"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>${t('latOk')}</span>` : '<span>Sync IPC · memory bottleneck</span>'}</div>`;
+          <div class="foot">${after ? `<span class="ok"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>${t('latOk')}</span>` : `<span>${t('latBefore')}</span>`}</div>`;
       };
       draw('before');
       main.querySelectorAll('.toggle button').forEach(b => b.addEventListener('click', () => {
